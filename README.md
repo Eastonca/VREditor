@@ -1,4 +1,6 @@
 # VR Level Editor
+[Watch the playtest video](https://youtu.be/2X5CA2_Ny2E?si=wwmsWJHkZABAjdfs)
+
 <img width="1623" height="1081" alt="image" src="https://github.com/user-attachments/assets/929700e2-5852-4b6a-9fff-f7c664abb499" />
 
 ## A Unity-based **VR Level Editor** that allows users to create game levels directly in VR.
